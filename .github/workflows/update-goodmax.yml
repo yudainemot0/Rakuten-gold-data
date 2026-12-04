@@ -17,7 +17,7 @@ name: Update GOOD Max data
 on:
   schedule:
     # 毎時17分（UTC）。正時ちょうどはGitHub側が混み、遅延しやすいのでずらしている。
-    - cron: "17 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch: {} # 手動実行も可能（Actionsタブ → Run workflow）
 
 permissions:
